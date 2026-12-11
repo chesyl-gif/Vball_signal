@@ -1,0 +1,5 @@
+sequence_id,label,image_path,frame_number,sequence_position
+Challenge_Request_001,Challenge_Request,Challenge_Request/frame1.jpg,1,1
+Challenge_Request_001,Challenge_Request,Challenge_Request/frame2.jpg,2,2
+Challenge_Request_001,Challenge_Request,Challenge_Request/frame3.jpg,3,3
+Challenge_Request_001,Challenge_Request,Challenge_Request/frame4.jpg,4,4

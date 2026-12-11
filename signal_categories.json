@@ -1,0 +1,32 @@
+{
+  "button1_no_buzzer": [
+    "Point_Awarded",
+    "Ball_In",
+    "Ball_Out",
+    "Catch",
+    "Double_Contact",
+    "Ball_Touched",
+    "Blocking_Fault",
+    "Misconduct_Warning",
+    "Misconduct_Penalty",
+    "Expulsion",
+    "Disqualification",
+    "End_Of_Set_Or_Match",
+    "Change_Of_Ends"
+  ],
+  "button2_with_buzzer": [
+    "Four_Hits",
+    "Net_Touched_By_Player",
+    "Reaching_Beyond_The_Net",
+    "Penetration_Under_The_Net",
+    "Attack_Hit_Fault",
+    "Service_Order_Fault",
+    "Double_Fault_And_Replay",
+    "Delay_Warning",
+    "Delay_Penalty",
+    "Challenge_Request",
+    "Ball_Not_Tossed",
+    "Time_Out",
+    "Substitution"
+  ]
+}

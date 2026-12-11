@@ -1,0 +1,35 @@
+{
+    "task": "individual_digit_recognition",
+    "input_samples": 120,
+    "input_features": 258,
+    "classes": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+    ],
+    "samples_per_digit": {
+        "0": 4,
+        "1": 8,
+        "2": 8,
+        "3": 8,
+        "4": 8,
+        "5": 8,
+        "6": 19,
+        "7": 19,
+        "8": 19,
+        "9": 19
+    },
+    "class_weighting": true,
+    "training_loss": 0.0019690468907356262,
+    "training_accuracy": 1.0,
+    "epochs_completed": 138,
+    "validation_performed": false,
+    "warning": "Training accuracy is not a measure of unseen-image accuracy. The dataset is small and imbalanced."
+}
